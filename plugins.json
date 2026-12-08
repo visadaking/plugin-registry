@@ -117,10 +117,10 @@
         "dashboard",
         "charts"
       ],
-      "version": "0.2.0",
-      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/releases/download/v0.2.0/plugin.zip",
+      "version": "0.2.1",
+      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/releases/download/v0.2.1/plugin.zip",
       "addedAt": "2026-02-19T00:00:00Z",
-      "sha256": "566cd5d2b74449c158f2ae37c69dce6bbb07494abe14c39f725d8b6b0fc940c9"
+      "sha256": "70580ee64f431df7153ea40ba6b79d55ec9c8e5f9d9ba7f8e5ff6a803d90b738"
     },
     {
       "id": "nuclear-plugin-musicbrainz",
@@ -390,10 +390,10 @@
         "lrclib",
         "media-controls"
       ],
-      "version": "1.8.7",
-      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.8.7/plugin.zip",
+      "version": "1.9.4",
+      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.9.4/plugin.zip",
       "addedAt": "2026-09-06T00:00:00Z",
-      "sha256": "e5f674f9c0a62fef00963dfe3634cf05317bca6cec98c9515d67a32ad2c954e9"
+      "sha256": "1323d741e94bc2e0302393bb3c9f3c82178624d9225a9c85fc3d304765a70491"
     },
     {
       "id": "nuclear-plugin-lrclib",
@@ -476,6 +476,28 @@
       "sha256": "f2c7d1363222f9e765c38f39f17c9dcff316d404df77442d8380d17412e9cc83"
     },
     {
+      "id": "nuclear-plugin-monochrome",
+      "name": "Monochrome",
+      "description": "Metadata and lossless streaming from Monochrome",
+      "author": "nukeop",
+      "repo": "NuclearPlayer/nuclear-plugin-monochrome",
+      "categories": [
+        "metadata",
+        "streaming"
+      ],
+      "tags": [
+        "metadata",
+        "streaming",
+        "lossless",
+        "flac",
+        "monochrome"
+      ],
+      "addedAt": "2026-11-19T00:00:00Z",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-monochrome/releases/download/v1.0.0/plugin.zip",
+      "sha256": "5eb0775cd4ed3937ac4d85552bc6a18f16d363cc66c4f951256b57e46843ae17"
+    },
+    {
       "id": "nuclear-plugin-spotify-home",
       "name": "Home & Liked Songs for Spotify",
       "description": "Spotify home in Nuclear: your Daily Mixes, new releases from your artists, Top 50 charts and Liked Songs as sidebar tabs, plus content for the Dashboard",
@@ -547,6 +569,96 @@
       "version": "0.6.2",
       "downloadUrl": "https://github.com/cbrunie/nuclear-plugin-subsonic/releases/download/v0.6.2/plugin.zip",
       "sha256": "d1efdb923d8e107d034361b1934058508b034299f7171006e4c60d9f71d356be"
+    },
+    {
+      "id": "nuclear-plugin-spotify-account-sync",
+      "name": "Spotify Account Sync",
+      "description": "Sync public Spotify profile playlists and playlist URLs into Nuclear with no login or API keys required",
+      "author": "ivan-petrovich1",
+      "repo": "ivan-petrovich1/nuclear-plugin-spotify-account-sync",
+      "category": "playlists",
+      "categories": [
+        "playlists"
+      ],
+      "tags": [
+        "spotify",
+        "playlists",
+        "sync",
+        "import"
+      ],
+      "addedAt": "2026-11-27T00:00:00Z",
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-spotify-account-sync/releases/download/v1.0.1/plugin.zip",
+      "sha256": "9041d8a1e461b6db615b1507704596bec72d5a99d57b5fca14b65197e5ec760e"
+    },
+    {
+      "id": "nuclear-plugin-mini-lyrics",
+      "name": "Mini Lyrics Player",
+      "description": "Live synced lyric ticker bar docked above Nuclear's player bar with click-to-open lyrics, bar toggle, and LRCLIB fallback",
+      "author": "ivan-petrovich1",
+      "repo": "ivan-petrovich1/nuclear-plugin-mini-lyrics",
+      "category": "lyrics",
+      "categories": [
+        "lyrics",
+        "other"
+      ],
+      "tags": [
+        "lyrics",
+        "synced-lyrics",
+        "lrclib",
+        "player-bar"
+      ],
+      "addedAt": "2026-11-27T00:00:00Z",
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-mini-lyrics/releases/download/v1.0.1/plugin.zip",
+      "sha256": "60a2176e1ff6449d48ca3cea6d1157370b75063c9d8d6eea0aba57c9995442d1"
+    },
+    {
+      "id": "nuclear-plugin-personalized-dashboard",
+      "name": "Personalized Dashboard",
+      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
+      "author": "ivan-petrovich1",
+      "repo": "ivan-petrovich1/nuclear-plugin-personalized-dashboard",
+      "category": "dashboard",
+      "categories": [
+        "dashboard",
+        "discovery"
+      ],
+      "tags": [
+        "dashboard",
+        "discovery",
+        "recommendations",
+        "for-you",
+        "mixes",
+        "radio"
+      ],
+      "addedAt": "2026-11-28T00:00:00Z",
+      "version": "1.1.0",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-personalized-dashboard/releases/download/v1.1.0/plugin.zip",
+      "sha256": "e0d4234368c0b130b1ad4561da70018e09f9742eead5683970002b37871b8712"
+    },
+    {
+      "id": "nuclear-mini-player-mobile",
+      "name": "Mini Player Mobile",
+      "description": "Mobile-friendly mini player with synced lyrics, queue/playlists, theme sync, and resilient host-API integration.",
+      "author": "visadaking",
+      "repo": "visadaking/nuclear-mini-player-mobile",
+      "category": "lyrics",
+      "categories": [
+        "lyrics",
+        "other"
+      ],
+      "tags": [
+        "mini-player",
+        "mobile",
+        "lyrics",
+        "synced-lyrics",
+        "queue"
+      ],
+      "addedAt": "2026-12-01T00:00:00Z",
+      "version": "1.0.0-beta.0",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
+      "sha256": "38d98a342d9f2d497cee6c13230a0e428139778c31c3ca47398780b277262207"
     }
   ],
   "version": 1
